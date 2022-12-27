@@ -6,4 +6,4 @@
 해결
 path라는 속성이 특정 경로에서만 쿠키를 활성화 시켜주기 때문에 지정된 login/kakao/ 하위 경로에서만 쿠키가 활성화 된다고 합니다. 받아온 토큰을 제대로 사용하기위해 `cookie.set("token", response.data.token, {path: "/"});` 으로 Path를 지정해 로그인 후 Intro(/) 페이지 에서부터 쿠키를 활성화 시켜주었습니다.
 
-![Screen_Recording_2022-12-27_at_12_53_20_PM_AdobeExpress](https://user-images.githubusercontent.com/110656247/209608602-9486ce4d-ae73-4bd3-a55c-03156a3ee45f.gif)
+![Screen_Recording_2022-12-27_at_12_55_35_PM_AdobeExpress](https://user-images.githubusercontent.com/110656247/209608754-3dcb88aa-31ef-4fc0-b146-2fbd4bab4680.gif)
